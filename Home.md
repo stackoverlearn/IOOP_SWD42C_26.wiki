@@ -14,3 +14,15 @@ You can find code snippets discussed during the class. **However feel free to ch
 * [Looping across Arrays](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Looping-across-Arrays)
 * [Using Generic Lists](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Generic-Lists)
 * [Manipulating Generic Lists using Loops](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Looping-Generic-Lists)
+
+
+### Strings
+* [String vs Char](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/String-vs-char)
+* [String Methods](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/String-Methods)
+* [String Concatenation](https://github.com/stackoverlearn/IOOP_SWD42B_26/wiki/String-Concatenation)
+
+
+### Methods
+* [Intro to Methods](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Introduction-to-Methods)
+* [Calling Static & Object Methods](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Calling-Static-and-Object-Methods)
+* [Random Number Generator](https://github.com/stackoverlearn/IOOP_SWD42C_26/wiki/Random-Number-Generator)
